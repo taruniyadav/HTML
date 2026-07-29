@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms</title>
+</head>
+<body>
+    <form style="background-color:antiquewhite;">
+        <fieldset>
+            <legend>PRACTICE FORM FOR EMPLOYEE</legend>
+            <label>EMPLOYEE EVENT FORM</label>
+            <br>
+            <br>
+            <label for="name">NAME:</label>
+            <input type="text" id="name">
+            <br>
+            <br>
+            <label for="age">AGE:</label>
+            <input type="number" id="age">
+            <br><br>
+            <label for="shift">SHIFT</label>
+            <input type="time" id="shift">
+            <br><br>
+            <label for="month">SELECT THE MONTH OF THE EVENT</label>
+            <input type="month" id="month">
+            <br><br>
+            <label for="week">SELECT THE WEEK FOR THE EVENT</label>
+            <input type="week" id="week">
+            <br><br>
+            <label for="theme">SELECT THE COLOR THEME FOR THE EVENT</label>
+            <input type="color" id="theme">
+            <br><br>
+            <label for="time">CHOOSE THE PERIOD OF THE DAY</label>
+            <input type="radio" id="time" name="period">MORNING
+            <input type="radio" id="time" name="period">EVENING
+            <br><br>
+            <label for="phnNo">EMERGENCY CONTACT</label>
+            <input type="mobilenumber" id="phNo">
+            <br><br>
+            <label for="secret">PIN FOR ENTRY</label>
+            <input type="password" id="secret">
+            <br><br>
+            <label for="place">SELECT THE PLACE FOR THE EVENT</label>
+            <input list="places">
+            <datalist id="places">
+                <option value="SHILPARAMAM">SHILPARAMAM</option>
+                <option value="BANQUET HALL(MEHDIPATNAM)">BANQUET HALL(MEHDIPATNAM)</option>
+                <option value="BANJARA HILLS RESTAURANT">BANJARA HILLS RESTAURANT</option>
+            </datalist>
+        </fieldset>
+    </form>
+
+    <table border="2px">
+        <thead>
+            <tr>
+            <th>A</th>
+            <th>B</th>
+            <th>C</th>
+            <th>D</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>a</td>
+                <td>b</td>
+                <td>d</td>
+                <td>c</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
